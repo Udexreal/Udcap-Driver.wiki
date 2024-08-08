@@ -53,3 +53,74 @@ Attach the tracker to the glove's data box. Note that the grooves on the mountin
 
 ## Powering On/Off
 Press and hold the power button for 2 seconds to turn it on. Press and hold for 3 seconds to turn off.
+![439d9c93-5a4b-4930-bac0-11cd153c3553](https://github.com/user-attachments/assets/c3017cb3-8a06-4ceb-9c38-76c9b192b033)
+
+## Charging
+Both Type-C ports on the glove's data box can be used for charging. The rated charging voltage is 5V.
+![f3dfd341-7afb-484e-8999-5aea316dec6e](https://github.com/user-attachments/assets/410716ab-5f70-4157-afda-6915b1ca45a3)
+Power Indicator Light
+
+# Software Settings
+[Setup](https://www.youtube.com/watch?v=r7JhKs-WRyg)
+## Download Software
+Udcap Driver software download link:https://github.com/Udexreal/Udcap-Driver
+
+## Software Installation
+Open the Udcap Driver software installation package and follow the installation process.
+![c5b9f691-10db-4c99-be96-f510a879880b](https://github.com/user-attachments/assets/9698d3ef-3a17-4d07-b2d3-e21c00cde5e2)
+
+## Glove Connection
+Open the Udcap Driver software and insert the USB dongle into the computer's USB port.
+![919fdbd2-1020-4046-a203-db297bf93a32](https://github.com/user-attachments/assets/97f0a4c9-9533-4b96-b548-1a85dc2fc5a5)
+
+Press and hold the glove power button for 2 seconds to turn it on.
+![output (2)](https://github.com/user-attachments/assets/30fbacee-5f7f-42e4-963d-73a634618304)
+
+The glove icon appears blue-green, indicating successful glove connection.
+![output](https://github.com/user-attachments/assets/fa1a5ba4-ba00-4a05-8a1d-47ec6104262f)
+
+## Calibration
+After successful glove connection, click the motion calibration button.
+
+Follow the tutorial to perform three calibration motions: clenched fist, fingers together, fingers spread apart.
+
+When calibrating the fist motion, try to keep the back of the hand facing up; when calibrating the fingers spread apart motion, try to spread the fingers apart with force to obtain better calibration results.
+
+## Motion Capture
+You can open or close the hand capture page.
+
+Hold down the right mouse button to drag the page and rotate the hand model. Click the button to reset the view.
+
+Click the maximize button on the hand capture page to see the independent hand capture page.
+
+The left side of the page displays your calibration results, with dark green representing perfect, light green representing excellent, yellow representing good, and red representing poor.
+
+You can switch between displaying hand models or hand data on the independent page.
+
+## Controller
+In the software menu - Controller, you can open the controller's independent page.
+
+VR gloves can cover and map all operation modes of general VR controllers.
+1. The logic of the joystick, AB buttons, and general VR controller is the same.
+2.The bending of the thumb maps to the TrackPad touchpad.
+3.The bending of the index finger maps to the Trigger trigger button.
+4.The bending of the middle finger and ring finger maps to the Grip holding button.
+5.Press the A and B buttons at the same time to map the system keys.
+
+## Joystick Calibration
+For first-time use, it is recommended to calibrate the joystick to ensure accuracy.
+
+Follow the tutorial for two calibration steps: center point calibration, range calibration.
+
+## Controller Settings
+On the controller settings page, you can adjust the dead zone of the joystick and the trigger threshold of the buttons.
+
+## Vibration Feedback
+On the vibration feedback page, you can click on the vibration points to test and experience the vibration effects of the joystick module.
+
+## SteamVR Settings
+Click on Settings - Startup/Shutdown - Manage Add-ons to ensure that the udcap driver is enabled.
+
+When the Udcap glove icon appears in the SteamVR device bar, it means the driver is effective.
+
+Turn on the base stations and connect to SteamVR. In SteamVR, set the base stations to handheld and assign them to left and right hands.
