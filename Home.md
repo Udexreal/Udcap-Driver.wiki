@@ -89,6 +89,7 @@ When calibrating the fist motion, try to keep the back of the hand facing up; wh
 
 ## Motion Capture
 You can open or close the hand capture page.
+
 ![3c7eab0c-c162-456a-ac3f-0e504410aa6f](https://github.com/user-attachments/assets/2b3cbae7-11ac-4011-9f32-c90d54438d3f)
 
 Hold down the right mouse button to drag the page and rotate the hand model. Click the button to reset the view.
