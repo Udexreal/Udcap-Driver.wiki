@@ -89,7 +89,6 @@ When calibrating the fist motion, try to keep the back of the hand facing up; wh
 
 ## Motion Capture
 You can open or close the hand capture page.
-
 ![3c7eab0c-c162-456a-ac3f-0e504410aa6f](https://github.com/user-attachments/assets/2b3cbae7-11ac-4011-9f32-c90d54438d3f)
 
 Hold down the right mouse button to drag the page and rotate the hand model. Click the button to reset the view.
@@ -110,10 +109,10 @@ In the software menu - Controller, you can open the controller's independent pag
 
 VR gloves can cover and map all operation modes of general VR controllers.
 1. The logic of the joystick, AB buttons, and general VR controller is the same.
-2.The bending of the thumb maps to the TrackPad touchpad.
-3.The bending of the index finger maps to the Trigger trigger button.
-4.The bending of the middle finger and ring finger maps to the Grip holding button.
-5.Press the A and B buttons at the same time to map the system keys.
+2. The bending of the thumb maps to the TrackPad touchpad.
+3. The bending of the index finger maps to the Trigger trigger button.
+4. The bending of the middle finger and ring finger maps to the Grip holding button.
+5. Press the A and B buttons at the same time to map the system keys.
 ![86b00db3-fc03-4e0a-b4b1-61c6d81c387e](https://github.com/user-attachments/assets/ab75899d-4d29-4ddc-8e09-72d9f67758e0)
 
 ## Joystick Calibration
