@@ -81,24 +81,31 @@ The glove icon appears blue-green, indicating successful glove connection.
 
 ## Calibration
 After successful glove connection, click the motion calibration button.
+![ca](https://github.com/user-attachments/assets/57baad16-35bb-4147-9146-4237662bb7d2)
 
 Follow the tutorial to perform three calibration motions: clenched fist, fingers together, fingers spread apart.
-
+![f2184fe9-742a-4982-81a9-d8bd250eb280](https://github.com/user-attachments/assets/f54121bd-1bd2-4f69-a7ec-01fec6b8cb04)
 When calibrating the fist motion, try to keep the back of the hand facing up; when calibrating the fingers spread apart motion, try to spread the fingers apart with force to obtain better calibration results.
 
 ## Motion Capture
 You can open or close the hand capture page.
+![3c7eab0c-c162-456a-ac3f-0e504410aa6f](https://github.com/user-attachments/assets/2b3cbae7-11ac-4011-9f32-c90d54438d3f)
 
 Hold down the right mouse button to drag the page and rotate the hand model. Click the button to reset the view.
+![move](https://github.com/user-attachments/assets/16b938f9-6a98-4a14-92ba-442b06d6e9aa)
 
 Click the maximize button on the hand capture page to see the independent hand capture page.
+![c8ded9e9-7705-4357-abde-79512caff4ed](https://github.com/user-attachments/assets/ebdacf88-2411-45ee-ac7d-b068bad75455)
 
 The left side of the page displays your calibration results, with dark green representing perfect, light green representing excellent, yellow representing good, and red representing poor.
+![5563d4b4-0619-4ccf-b465-cc4de66d90a8](https://github.com/user-attachments/assets/54f7bbac-e198-437e-a0bc-3c8a27ba1ae1)
 
 You can switch between displaying hand models or hand data on the independent page.
+![dc8f2997-45b4-49e1-a170-f5b350ad3087](https://github.com/user-attachments/assets/50113f30-fd71-40d9-ad1e-958057cf38d0)
 
 ## Controller
 In the software menu - Controller, you can open the controller's independent page.
+![0ed06419-e47b-4d49-88bc-107b44bbf698](https://github.com/user-attachments/assets/20a61c2c-d44b-4f74-aac1-e88f003e3152)
 
 VR gloves can cover and map all operation modes of general VR controllers.
 1. The logic of the joystick, AB buttons, and general VR controller is the same.
@@ -106,21 +113,45 @@ VR gloves can cover and map all operation modes of general VR controllers.
 3.The bending of the index finger maps to the Trigger trigger button.
 4.The bending of the middle finger and ring finger maps to the Grip holding button.
 5.Press the A and B buttons at the same time to map the system keys.
+![86b00db3-fc03-4e0a-b4b1-61c6d81c387e](https://github.com/user-attachments/assets/ab75899d-4d29-4ddc-8e09-72d9f67758e0)
 
 ## Joystick Calibration
 For first-time use, it is recommended to calibrate the joystick to ensure accuracy.
+![1cab9820-5b61-4758-9943-9ce9885eb529](https://github.com/user-attachments/assets/852ca483-2347-4ab4-b49b-08653ddb1fb9)
 
 Follow the tutorial for two calibration steps: center point calibration, range calibration.
+![6a535127-fd07-491a-96d4-3894ef7fcebb](https://github.com/user-attachments/assets/54bcf1a6-efa5-4d61-a98c-91b196d43bb0)
 
 ## Controller Settings
 On the controller settings page, you can adjust the dead zone of the joystick and the trigger threshold of the buttons.
+![4c71c418-b999-4ada-ac38-6d113d59efb6](https://github.com/user-attachments/assets/07e289cc-9866-40c7-b832-e0ec801074bd)
 
 ## Vibration Feedback
 On the vibration feedback page, you can click on the vibration points to test and experience the vibration effects of the joystick module.
+![691b8a7b-bd3c-46bf-adba-1ae530e7c503](https://github.com/user-attachments/assets/de2a0689-95bf-4324-b768-5b257f9659a6)
 
 ## SteamVR Settings
 Click on Settings - Startup/Shutdown - Manage Add-ons to ensure that the udcap driver is enabled.
-
+![3edc9af8-05a0-46ec-bd61-eae2f0fbe3ca](https://github.com/user-attachments/assets/e2573753-525d-4134-9587-1703c43f13ac)
+![6d1a9fb9-b9ee-403c-b0a0-d411ecb81cd9](https://github.com/user-attachments/assets/9fcdc6a4-983d-407f-9c02-06a6582104cb)
+![0a07d1ee-b285-44de-8775-6c595693e4c1](https://github.com/user-attachments/assets/c85c5ebc-2d73-4612-9aa9-0e58a69287ee)
 When the Udcap glove icon appears in the SteamVR device bar, it means the driver is effective.
+![2222222222](https://github.com/user-attachments/assets/2bdde34f-76cd-4767-999d-04cd1aa25aed)
 
 Turn on the base stations and connect to SteamVR. In SteamVR, set the base stations to handheld and assign them to left and right hands.
+![5b23f6e8-56ce-4f56-b07d-be17ad5eeb90](https://github.com/user-attachments/assets/55cc2249-1f98-4cbe-a8df-51d446041f61)
+![df4e06cc-0e06-4d61-b6a2-03fbeea671fb](https://github.com/user-attachments/assets/810097e3-7e90-4368-945e-9e437d61dd3d)
+![2cfcd0ad-4f0e-4848-bc51-98d8464088e4](https://github.com/user-attachments/assets/567b5496-72f5-4a66-bcb0-41f172133fa3)
+When the Udcap glove icon in the SteamVR device bar is highlighted, it means the base stations and gloves are successfully bound.
+![226e738a-0dcf-4376-be45-79d41d69bafe](https://github.com/user-attachments/assets/2ddff2a7-a9ec-4ba4-9477-63a5fc939f5d)
+
+## Spatial Localization
+In the software menu, navigate to Spatial Localization to open an independent page for spatial positioning.
+![88e93aa8-0922-422b-905a-21e29e20dee2](https://github.com/user-attachments/assets/7dc21d40-af5b-4270-95bc-caaf1ac4ca7d)
+
+In the software menu, navigate to Spatial Localization to open an independent page for spatial positioning.
+![aea17ada-b2e5-48c7-a5e7-d059e4be6c6a](https://github.com/user-attachments/assets/30ef85e2-d1d7-46a5-b9af-007cf6a52e2c)
+
+If you wish to customize and adjust the spatial position of the gloves, you can make adjustments on top of the preset scheme and save it.
+![55555666666](https://github.com/user-attachments/assets/6f0d7600-624a-4763-a2ac-169f5b729c88)
+If you're not using Lighthouse headsets, you'll need to install SpaceCalibration for spatial positioning calibration between the headset and SteamVR.
