@@ -113,6 +113,7 @@ VR gloves can cover and map all operation modes of general VR controllers.
 3. The bending of the index finger maps to the Trigger trigger button.
 4. The bending of the middle finger and ring finger maps to the Grip holding button.
 5. Press the A and B buttons at the same time to map the system keys.
+
 ![86b00db3-fc03-4e0a-b4b1-61c6d81c387e](https://github.com/user-attachments/assets/ab75899d-4d29-4ddc-8e09-72d9f67758e0)
 
 ## Joystick Calibration
