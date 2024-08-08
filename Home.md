@@ -23,7 +23,7 @@ Tracker Mounting Base: 1/4 Standard Screw、Fixation Points、Fixation Grooves
 # Hardware Setup
 [Setup](https://www.youtube.com/watch?v=r7JhKs-WRyg)
 
-Wearing Gloves
+## Wearing Gloves
 Open the Velcro and insert your entire hand from the bottom, pulling the sides to assist.
 ![ae645579-264b-4f4c-b54a-f79651dcf3ac](https://github.com/user-attachments/assets/e7383345-54d1-4a0b-b446-0358a88f25f4)
 
