@@ -89,6 +89,7 @@ When calibrating the fist motion, try to keep the back of the hand facing up; wh
 
 ## Motion Capture
 You can open or close the hand capture page.
+
 ![3c7eab0c-c162-456a-ac3f-0e504410aa6f](https://github.com/user-attachments/assets/2b3cbae7-11ac-4011-9f32-c90d54438d3f)
 
 Hold down the right mouse button to drag the page and rotate the hand model. Click the button to reset the view.
@@ -133,17 +134,22 @@ On the vibration feedback page, you can click on the vibration points to test an
 
 ## SteamVR Settings
 Click on Settings - Startup/Shutdown - Manage Add-ons to ensure that the udcap driver is enabled.
+
+
 ![3edc9af8-05a0-46ec-bd61-eae2f0fbe3ca](https://github.com/user-attachments/assets/e2573753-525d-4134-9587-1703c43f13ac)
 ![6d1a9fb9-b9ee-403c-b0a0-d411ecb81cd9](https://github.com/user-attachments/assets/9fcdc6a4-983d-407f-9c02-06a6582104cb)
 ![0a07d1ee-b285-44de-8775-6c595693e4c1](https://github.com/user-attachments/assets/c85c5ebc-2d73-4612-9aa9-0e58a69287ee)
 When the Udcap glove icon appears in the SteamVR device bar, it means the driver is effective.
+
 ![2222222222](https://github.com/user-attachments/assets/2bdde34f-76cd-4767-999d-04cd1aa25aed)
 
 Turn on the base stations and connect to SteamVR. In SteamVR, set the base stations to handheld and assign them to left and right hands.
+
 ![5b23f6e8-56ce-4f56-b07d-be17ad5eeb90](https://github.com/user-attachments/assets/55cc2249-1f98-4cbe-a8df-51d446041f61)
 ![df4e06cc-0e06-4d61-b6a2-03fbeea671fb](https://github.com/user-attachments/assets/810097e3-7e90-4368-945e-9e437d61dd3d)
 ![2cfcd0ad-4f0e-4848-bc51-98d8464088e4](https://github.com/user-attachments/assets/567b5496-72f5-4a66-bcb0-41f172133fa3)
 When the Udcap glove icon in the SteamVR device bar is highlighted, it means the base stations and gloves are successfully bound.
+
 ![226e738a-0dcf-4376-be45-79d41d69bafe](https://github.com/user-attachments/assets/2ddff2a7-a9ec-4ba4-9477-63a5fc939f5d)
 
 ## Spatial Localization
