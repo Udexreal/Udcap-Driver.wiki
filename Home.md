@@ -31,3 +31,25 @@ Press between your fingers with the other hand to ensure each finger fits snugly
 ![51dd8b1a-b77b-4844-97cc-2fbbaa320f86](https://github.com/user-attachments/assets/bd193080-7b64-4f2e-a01b-18077ee8979e)
 ![image](https://github.com/user-attachments/assets/d6890501-ea2c-42a6-b4c1-4f154dfbfe5e)
 
+Adjust the wrist Velcro for a comfortable fit.
+![9e264ee9-8f84-4614-a951-907e8d736f6e](https://github.com/user-attachments/assets/5bbf15e5-0367-46f3-9442-6489e46b5ef6)
+
+# Installing Joystick Module
+Insert the joystick connection cable into the Type-C port on the inner side of the glove. Ensure the cable is aligned to match the glove. Use the L side for the left glove and the R side for the right glove.
+![0084c4c2-dbf5-4243-991e-187bed06c6e6](https://github.com/user-attachments/assets/66665768-100b-41a0-955d-886736e593a3)
+
+Insert the other end of the joystick connection cable into the Type-C port on the joystick module. Use the L joystick for the left glove and the R joystick for the right glove.
+![09b431d6-25d4-40cf-82e3-732811758592](https://github.com/user-attachments/assets/d11ced86-3994-4e88-b84c-523a8cbaef76)
+
+Attach the joystick module to the index finger using the provided Velcro, adjusting for comfort and a secure fit.
+![d2b17baa-40cd-4a62-b717-e67f1a52d182](https://github.com/user-attachments/assets/12473414-0497-48f5-bdaa-8d75669c82a8)
+
+## Installing Tracker
+Connect your tracker to the adapter using the 1/4 standard screw at the bottom, ensuring it aligns with the fixation points.
+![image](https://github.com/user-attachments/assets/31f1a74a-70da-4cd5-bc14-c7391cb9893a)
+
+Attach the tracker to the glove's data box. Note that the grooves on the mounting base differ in width to prevent incorrect installation.
+![1c756b60-350d-48cb-b2c2-21abc4b80428](https://github.com/user-attachments/assets/b05a49af-4e62-4b23-a898-3dcaedbfa47e)
+
+## Powering On/Off
+Press and hold the power button for 2 seconds to turn it on. Press and hold for 3 seconds to turn off.
